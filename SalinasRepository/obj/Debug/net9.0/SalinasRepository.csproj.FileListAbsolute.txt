@@ -1,0 +1,17 @@
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.csproj.AssemblyReference.cache
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.AssemblyInfoInputs.cache
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.AssemblyInfo.cs
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.csproj.CoreCompileInputs.cache
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasRepository.deps.json
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasRepository.dll
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasRepository.pdb
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasDomain.dll
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasFramework.dll
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasDomain.pdb
+C:\SALINASIPT\SalinasSolution\SalinasRepository\bin\Debug\net9.0\SalinasFramework.pdb
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasR.6B059620.Up2Date
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.dll
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\refint\SalinasRepository.dll
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\SalinasRepository.pdb
+C:\SALINASIPT\SalinasSolution\SalinasRepository\obj\Debug\net9.0\ref\SalinasRepository.dll

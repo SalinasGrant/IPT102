@@ -1,0 +1,6 @@
+C:\SALINASIPT\SalinasSolution\SalinasData\bin\Debug\SalinasData.dacpac
+C:\SALINASIPT\SalinasSolution\SalinasData\obj\Debug\SalinasData.sqlproj.AssemblyReference.cache
+C:\SALINASIPT\SalinasSolution\SalinasData\obj\Debug\SalinasData.dll
+C:\SALINASIPT\SalinasSolution\SalinasData\obj\Debug\SalinasData.pdb
+C:\SALINASIPT\SalinasSolution\SalinasData\bin\Debug\SalinasData.dll
+C:\SALINASIPT\SalinasSolution\SalinasData\bin\Debug\SalinasData.pdb

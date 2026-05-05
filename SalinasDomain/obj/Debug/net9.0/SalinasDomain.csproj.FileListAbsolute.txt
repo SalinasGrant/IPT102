@@ -1,0 +1,11 @@
+C:\SALINASIPT\SalinasSolution\SalinasDomain\bin\Debug\net9.0\SalinasDomain.deps.json
+C:\SALINASIPT\SalinasSolution\SalinasDomain\bin\Debug\net9.0\SalinasDomain.dll
+C:\SALINASIPT\SalinasSolution\SalinasDomain\bin\Debug\net9.0\SalinasDomain.pdb
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.AssemblyInfoInputs.cache
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.AssemblyInfo.cs
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.csproj.CoreCompileInputs.cache
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.dll
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\refint\SalinasDomain.dll
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\SalinasDomain.pdb
+C:\SALINASIPT\SalinasSolution\SalinasDomain\obj\Debug\net9.0\ref\SalinasDomain.dll

@@ -1,0 +1,120 @@
+@page "/carwash/edit/{CarId:int}"
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+@rendermode InteractiveServer
+@inject IUpdateCommand UpdateCommand
+@inject IReadCarwashById ReadCarwashById
+@inject NavigationManager Navigation
+
+<PageTitle>Edit Customer</PageTitle>
+
+<div class="container mt-4" style="max-width:520px;">
+    <div class="card shadow-sm">
+        <div class="card-header bg-warning">
+            <h4 class="mb-0">Edit Customer</h4>
+        </div>
+        <div class="card-body">
+            @if (isLoading)
+            {
+                <p><em>Loading...</em></p>
+            }
+            else if (model == null)
+            {
+                <div class="alert alert-danger">Record not found.</div>
+                <a href="/carwash" class="btn btn-secondary">Back</a>
+            }
+            else
+            {
+                <EditForm Model="model" OnValidSubmit="HandleSubmit">
+                    <DataAnnotationsValidator />
+                    <ValidationSummary class="text-danger" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Customer Name <span class="text-danger">*</span></label>
+                        <InputText class="form-control" @bind-Value="model.Customersname" placeholder="Enter customer name" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contact Number</label>
+                        <InputText class="form-control" @bind-Value="model.Contactnumber" placeholder="Enter contact number" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Car Model</label>
+                        <InputText class="form-control" @bind-Value="model.Carmodel" placeholder="Enter car model" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Car Color</label>
+                        <InputText class="form-control" @bind-Value="model.Carcolor" placeholder="Enter car color" />
+                    </div>
+
+                    @if (errorMessage != null)
+                    {
+                        <div class="alert alert-danger">@errorMessage</div>
+                    }
+
+                    <div class="d-flex justify-content-between">
+                        <a href="/carwash" class="btn btn-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-warning" disabled="@isSaving">
+                            @(isSaving ? "Updating..." : "Update")
+                        </button>
+                    </div>
+                </EditForm>
+            }
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public int CarId { get; set; }
+
+    private Domain.Models.Carwash? model;
+    private bool isLoading = true;
+    private bool isSaving = false;
+    private string? errorMessage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            model = await ReadCarwashById.ExecuteAsync(CarId);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error loading record: {ex.Message}";
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private async Task HandleSubmit()
+    {
+        if (model == null) return;
+
+        if (string.IsNullOrWhiteSpace(model.Customersname))
+        {
+            errorMessage = "Customer Name is required.";
+            return;
+        }
+
+        isSaving = true;
+        errorMessage = null;
+
+        try
+        {
+            await UpdateCommand.ExecuteAsync(model);
+            Navigation.NavigateTo("/carwash");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error updating: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+}

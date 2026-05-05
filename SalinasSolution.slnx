@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="SalinasBlazorWeb/SalinasBlazorWeb.csproj" />
+  <Project Path="SalinasData/SalinasData.sqlproj" Id="77c10421-7a05-4755-9f88-374b0a5fbd20">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SalinasDomain/SalinasDomain.csproj" />
+  <Project Path="SalinasFramework/SalinasFramework.csproj" />
+  <Project Path="SalinasRepository/SalinasRepository.csproj" />
+  <Project Path="SalinasWPF/SalinasWPF.csproj" />
+</Solution>

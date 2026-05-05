@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SALINASIPT\\SalinasSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D795FA44-7CF8-14E3-FFB8-59C11D0AF286}|SalinasBlazorWeb\\SalinasBlazorWeb.csproj|c:\\salinasipt\\salinassolution\\salinasblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D795FA44-7CF8-14E3-FFB8-59C11D0AF286}|SalinasBlazorWeb\\SalinasBlazorWeb.csproj|solutionrelative:salinasblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D795FA44-7CF8-14E3-FFB8-59C11D0AF286}|SalinasBlazorWeb\\SalinasBlazorWeb.csproj|c:\\salinasipt\\salinassolution\\salinasblazorweb\\components\\account\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D795FA44-7CF8-14E3-FFB8-59C11D0AF286}|SalinasBlazorWeb\\SalinasBlazorWeb.csproj|solutionrelative:salinasblazorweb\\components\\account\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00841BCF-7E70-F463-CE5B-25728D89FA37}|SalinasDomain\\SalinasDomain.csproj|c:\\salinasipt\\salinassolution\\salinasdomain\\commands\\icreatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00841BCF-7E70-F463-CE5B-25728D89FA37}|SalinasDomain\\SalinasDomain.csproj|solutionrelative:salinasdomain\\commands\\icreatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\SALINASIPT\\SalinasSolution\\SalinasBlazorWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "SalinasBlazorWeb\\appsettings.json",
+              "ToolTip": "C:\\SALINASIPT\\SalinasSolution\\SalinasBlazorWeb\\appsettings.json",
+              "RelativeToolTip": "SalinasBlazorWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T02:05:20.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.razor",
+              "DocumentMoniker": "C:\\SALINASIPT\\SalinasSolution\\SalinasBlazorWeb\\Components\\Account\\Pages\\Register.razor",
+              "RelativeDocumentMoniker": "SalinasBlazorWeb\\Components\\Account\\Pages\\Register.razor",
+              "ToolTip": "C:\\SALINASIPT\\SalinasSolution\\SalinasBlazorWeb\\Components\\Account\\Pages\\Register.razor",
+              "RelativeToolTip": "SalinasBlazorWeb\\Components\\Account\\Pages\\Register.razor",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T01:18:47.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICreateCommand.cs",
+              "DocumentMoniker": "C:\\SALINASIPT\\SalinasSolution\\SalinasDomain\\Commands\\ICreateCommand.cs",
+              "RelativeDocumentMoniker": "SalinasDomain\\Commands\\ICreateCommand.cs",
+              "ToolTip": "C:\\SALINASIPT\\SalinasSolution\\SalinasDomain\\Commands\\ICreateCommand.cs",
+              "RelativeToolTip": "SalinasDomain\\Commands\\ICreateCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:22:01.972Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

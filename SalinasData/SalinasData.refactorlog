@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="9efb535d-dfe2-46f9-b372-6878778fbd75" ChangeDateTime="04/27/2026 02:51:30">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CarID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="291ec132-8681-4d7b-afb5-a63d4c891a01" ChangeDateTime="04/27/2026 02:52:12">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Car Color]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Car Model" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="5c022ae3-b7eb-4ac5-883d-d03d0d7c16ca" ChangeDateTime="04/27/2026 02:54:20">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Car Model]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Contact Number" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7a96b3c5-4bfa-463a-a6b7-14c496bfae3e" ChangeDateTime="04/27/2026 02:54:32">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Car Color]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Car Model" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="080a3a72-a84d-424d-ac0e-cddb54750721" ChangeDateTime="04/27/2026 03:20:02">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Customers name]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Customersname" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d6065e2e-16eb-4475-b796-7e05c89ff65d" ChangeDateTime="04/27/2026 03:20:07">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Contact Number]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Contactnumber" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="27909e51-9c52-47ed-a2de-04ad69ad4003" ChangeDateTime="04/27/2026 03:20:12">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Car Model]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Carmodel" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ba50cb6f-0039-4567-8a0e-54ae15967e30" ChangeDateTime="04/27/2026 03:20:17">
+    <Property Name="ElementName" Value="[dbo].[Carwash].[Car Color]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Carwash]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Carcolor" />
+  </Operation>
+</Operations>

@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Carwash] (Table)
+       [dbo].[CreateCarwash] (Procedure)
+       [dbo].[DeleteCarwash] (Procedure)
+       [dbo].[GetallCarwash] (Procedure)
+       [dbo].[GetCarwash] (Procedure)
+       [dbo].[UpdateCarwash] (Procedure)
+
+** Supporting actions

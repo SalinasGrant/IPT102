@@ -1,0 +1,166 @@
+@page "/carwash"
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+@rendermode InteractiveServer
+@inject IGetallCarwash GetAllCarwash
+@inject IDeleteCommand DeleteCommand
+@inject NavigationManager Navigation
+
+<PageTitle>Carwash List</PageTitle>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Carwash Records</h2>
+        <a href="/carwash/add" class="btn btn-primary">+ Add Customer</a>
+    </div>
+
+    @if (isLoading)
+    {
+        <p><em>Loading...</em></p>
+    }
+    else if (carwashList == null || !carwashList.Any())
+    {
+        <div class="alert alert-info">No records found.</div>
+    }
+    else
+    {
+        <div class="mb-3">
+            <input class="form-control" placeholder="Search..." @bind="searchText" @bind:event="oninput" />
+        </div>
+
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Customer Name</th>
+                    <th>Contact Number</th>
+                    <th>Car Model</th>
+                    <th>Car Color</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in FilteredList)
+                {
+                    <tr>
+                        <td>@item.CarID</td>
+                        <td>@item.Customersname</td>
+                        <td>@item.Contactnumber</td>
+                        <td>@item.Carmodel</td>
+                        <td>@item.Carcolor</td>
+                        <td>
+                            <a href="/carwash/edit/@item.CarID" class="btn btn-sm btn-warning me-1">Edit</a>
+                            <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(item)">Delete</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    @if (errorMessage != null)
+    {
+        <div class="alert alert-danger mt-2">@errorMessage</div>
+    }
+</div>
+
+@if (showDeleteConfirm && itemToDelete != null)
+{
+    <div class="modal fade show d-block" tabindex="-1" style="background:rgba(0,0,0,0.5)">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirm Delete</h5>
+                </div>
+                <div class="modal-body">
+                    Are you sure you want to delete <strong>@itemToDelete.Customersname</strong>?
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" @onclick="CancelDelete">Cancel</button>
+                    <button class="btn btn-danger" @onclick="ExecuteDelete">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private IEnumerable<CarwashModel>? carwashList;
+    private bool isLoading = true;
+    private string searchText = string.Empty;
+    private string? errorMessage;
+    private bool showDeleteConfirm = false;
+    private CarwashModel? itemToDelete;
+
+    // Alias to avoid name conflict with the page class
+    private class CarwashModel : Domain.Models.Carwash { }
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        isLoading = true;
+        errorMessage = null;
+        try
+        {
+            var result = await GetAllCarwash.ExecuteAsync();
+            carwashList = result?.Select(c => new CarwashModel
+            {
+                CarID = c.CarID,
+                Customersname = c.Customersname,
+                Contactnumber = c.Contactnumber,
+                Carmodel = c.Carmodel,
+                Carcolor = c.Carcolor
+            });
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error loading data: {ex.Message}";
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private IEnumerable<CarwashModel> FilteredList =>
+        string.IsNullOrWhiteSpace(searchText)
+            ? carwashList ?? Enumerable.Empty<CarwashModel>()
+            : (carwashList ?? Enumerable.Empty<CarwashModel>()).Where(c =>
+                c.Customersname.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+                c.Contactnumber.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+                c.Carmodel.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+                c.Carcolor.Contains(searchText, StringComparison.OrdinalIgnoreCase));
+
+    private void ConfirmDelete(CarwashModel item)
+    {
+        itemToDelete = item;
+        showDeleteConfirm = true;
+    }
+
+    private void CancelDelete()
+    {
+        itemToDelete = null;
+        showDeleteConfirm = false;
+    }
+
+    private async Task ExecuteDelete()
+    {
+        if (itemToDelete == null) return;
+        try
+        {
+            await DeleteCommand.ExecuteAsync(itemToDelete);
+            showDeleteConfirm = false;
+            itemToDelete = null;
+            await LoadData();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error deleting: {ex.Message}";
+            showDeleteConfirm = false;
+        }
+    }
+}
